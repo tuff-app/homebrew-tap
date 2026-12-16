@@ -1,6 +1,6 @@
 cask "tuff" do
-  version "13.5.2"
-  sha256 "127738c98a241eb16a378028e3b1d362ad0a75956cbd9fdc6e1e9a282d77d00a"
+  version "13.6.0"
+  sha256 "57c3cd074b6de18b5382ef35b54f2e4302a27cdfb25042e9dba53c7fddcd80d4"
 
   url "https://github.com/tuff-app/TUFF/releases/download/v#{version}/TUFF-v#{version}-macos-arm64.zip"
   name "TUFF"
